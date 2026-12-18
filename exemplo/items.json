@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "name": "Cutting",
+      "uptime_pct": 94,
+      "cycle_time_s": 38,
+      "defect_pct": 1.2
+    },
+    {
+      "name": "Welding",
+      "uptime_pct": 88,
+      "cycle_time_s": 72,
+      "defect_pct": 2.8
+    },
+    {
+      "name": "Painting",
+      "uptime_pct": 91,
+      "cycle_time_s": 64,
+      "defect_pct": 1.9
+    },
+    {
+      "name": "Assembly A",
+      "uptime_pct": 96,
+      "cycle_time_s": 45,
+      "defect_pct": 0.8
+    },
+    {
+      "name": "Assembly B",
+      "uptime_pct": 83,
+      "cycle_time_s": 96,
+      "defect_pct": 3.6
+    },
+    {
+      "name": "Packaging",
+      "uptime_pct": 98,
+      "cycle_time_s": 22,
+      "defect_pct": 0.4
+    }
+  ]
+}
