@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="354" viewBox="0 0 900 354">
+<rect width="900" height="100%" fill="#070b14"/>
+<text x="36" y="44" font-family="sans-serif" font-size="26" font-weight="bold" fill="#f1f5f9">ARA 2053 — Factory Digital Twin Board</text>
+<text x="36" y="70" font-family="sans-serif" font-size="15" fill="#94a3b8">Station efficiency (0-100) · demo 2026-12-18</text>
+<text x="36" y="116" font-family="sans-serif" font-size="16" fill="#e2e8f0">Packaging</text>
+<rect x="300" y="96" width="460" height="24" rx="12" fill="#1e293b"/>
+<rect x="300" y="96" width="422.3" height="24" rx="12" fill="#e879f9"/>
+<text x="776" y="116" font-family="sans-serif" font-size="17" font-weight="bold" fill="#e879f9">91.8</text>
+<text x="36" y="160" font-family="sans-serif" font-size="16" fill="#e2e8f0">Cutting</text>
+<rect x="300" y="140" width="460" height="24" rx="12" fill="#1e293b"/>
+<rect x="300" y="140" width="384.1" height="24" rx="12" fill="#e879f9"/>
+<text x="776" y="160" font-family="sans-serif" font-size="17" font-weight="bold" fill="#e879f9">83.5</text>
+<text x="36" y="204" font-family="sans-serif" font-size="16" fill="#e2e8f0">Assembly A</text>
+<rect x="300" y="184" width="460" height="24" rx="12" fill="#1e293b"/>
+<rect x="300" y="184" width="383.2" height="24" rx="12" fill="#e879f9"/>
+<text x="776" y="204" font-family="sans-serif" font-size="17" font-weight="bold" fill="#e879f9">83.3</text>
+<text x="36" y="248" font-family="sans-serif" font-size="16" fill="#e2e8f0">Painting</text>
+<rect x="300" y="228" width="460" height="24" rx="12" fill="#1e293b"/>
+<rect x="300" y="228" width="335.8" height="24" rx="12" fill="#e879f9"/>
+<text x="776" y="248" font-family="sans-serif" font-size="17" font-weight="bold" fill="#e879f9">73.0</text>
+<text x="36" y="292" font-family="sans-serif" font-size="16" fill="#e2e8f0">Welding</text>
+<rect x="300" y="272" width="460" height="24" rx="12" fill="#1e293b"/>
+<rect x="300" y="272" width="309.1" height="24" rx="12" fill="#e879f9"/>
+<text x="776" y="292" font-family="sans-serif" font-size="17" font-weight="bold" fill="#e879f9">67.2</text>
+<text x="36" y="336" font-family="sans-serif" font-size="16" fill="#e2e8f0">Assembly B</text>
+<rect x="300" y="316" width="460" height="24" rx="12" fill="#1e293b"/>
+<rect x="300" y="316" width="258.5" height="24" rx="12" fill="#e879f9"/>
+<text x="776" y="336" font-family="sans-serif" font-size="17" font-weight="bold" fill="#e879f9">56.2</text>
+</svg>
